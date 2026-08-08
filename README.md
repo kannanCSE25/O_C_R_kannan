@@ -6,19 +6,6 @@
 
 ---
 
-## 🔗 DEMO & EVALUATION LINKS SUMMARY
-
-- **GitHub Repository**: [https://github.com/santhiya-002/O_C_R](https://github.com/santhiya-002/O_C_R)
-- **Live Vercel Frontend**: [https://o-c-r.vercel.app/](https://o-c-r.vercel.app/)
-- **Live Render Backend API**: [https://o-c-r.onrender.com](https://o-c-r.onrender.com)
-- **Project Documentation**: [Google Drive Folder](https://drive.google.com/drive/folders/14DzQTvjcoyOIxSPvTf2w_pOjI-bqthNX?usp=sharing)
-- **Project Demo Video**: [Google Drive Folder](https://drive.google.com/drive/folders/1cYiRFA9p4zu_ApVhvpJpcxI8RBrXf5Tg?usp=sharing)
-- **Admin Email**: `admin@coreresolvedesk.com` | **Password**: `admin123`
-- **Agent Email**: `agent@coreresolvedesk.com` | **Password**: `agent123`
-- **User Email**: `user@coreresolvedesk.com`   | **Password**: `user123`
-
----
-
 ## 🔄 USER FLOW
 
 ```text
@@ -120,3 +107,16 @@ cd client
 npm run dev
 # Running on http://localhost:3000
 ```
+
+---
+
+## 🔗 DEMO & EVALUATION LINKS SUMMARY
+
+- **GitHub Repository**: [https://github.com/santhiya-002/O_C_R](https://github.com/santhiya-002/O_C_R)
+- **Live Vercel Frontend**: [https://o-c-r.vercel.app/](https://o-c-r.vercel.app/)
+- **Live Render Backend API**: [https://o-c-r.onrender.com](https://o-c-r.onrender.com)
+- **Project Documentation**: [Google Drive Folder](https://drive.google.com/drive/folders/14DzQTvjcoyOIxSPvTf2w_pOjI-bqthNX?usp=drive_link)
+- **Project Demo Video**: [Google Drive Folder](https://drive.google.com/drive/folders/1cYiRFA9p4zu_ApVhvpJpcxI8RBrXf5Tg?usp=drive_link)
+- **Admin Email**: `admin@coreresolvedesk.com` | **Password**: `admin123`
+- **Agent Email**: `agent@coreresolvedesk.com` | **Password**: `agent123`
+- **User Email**: `user@coreresolvedesk.com`   | **Password**: `user123`
