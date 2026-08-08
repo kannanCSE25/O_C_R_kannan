@@ -6,7 +6,20 @@
 
 ---
 
-## USER FLOW
+## 🔗 DEMO & EVALUATION LINKS SUMMARY
+
+- **GitHub Repository**: [https://github.com/santhiya-002/O_C_R](https://github.com/santhiya-002/O_C_R)
+- **Live Vercel Frontend**: [https://o-c-r.vercel.app/](https://o-c-r.vercel.app/)
+- **Live Render Backend API**: [https://o-c-r.onrender.com](https://o-c-r.onrender.com)
+- **Project Documentation**: [Google Drive Folder](https://drive.google.com/drive/folders/14DzQTvjcoyOIxSPvTf2w_pOjI-bqthNX?usp=sharing)
+- **Project Demo Video**: [Google Drive Folder](https://drive.google.com/drive/folders/1cYiRFA9p4zu_ApVhvpJpcxI8RBrXf5Tg?usp=sharing)
+- **Admin Email**: `admin@coreresolvedesk.com` | **Password**: `admin123`
+- **Agent Email**: `agent@coreresolvedesk.com` | **Password**: `agent123`
+- **User Email**: `user@coreresolvedesk.com`   | **Password**: `user123`
+
+---
+
+## 🔄 USER FLOW
 
 ```text
 [ User / Customer ]
@@ -23,15 +36,15 @@
 
 ---
 
-## MVC PATTERN EXPLANATION
+## 🏛 MVC PATTERN EXPLANATION
 
 - **Model Layer (`server/src/models/`)**: Mongoose models defining schemas for `User.js`, `Complaint.js`, `Chat.js`, and `Feedback.js`.
-- **View Layer (`client/src/`)**: Dynamic React components rendered with glassmorphism CSS backdrop filters, responsive grid structures, and interactive states.
+- **View Layer (`client/src/`)**: Dynamic React components rendered with a modern, vibrant **Airy Sunrise Light Theme**, utilizing clean CSS grid structures, and interactive states.
 - **Controller Layer (`server/src/controllers/`)**: Business logic processing requests, performing database CRUD operations, and returning structured JSON API payloads.
 
 ---
 
-## 2. PROJECT SETUP AND CONFIGURATION
+## 🛠 2. PROJECT SETUP AND CONFIGURATION
 
 ### Folder Structure
 
@@ -58,7 +71,7 @@ Online Complaint Registration System/
 
 ---
 
-## 3. BACKEND DEVELOPMENT
+## ⚙️ 3. BACKEND DEVELOPMENT
 
 ### Backend Server Configuration (`server/server.js`)
 
@@ -67,7 +80,7 @@ Online Complaint Registration System/
 
 ### Database Seeding:
 
-Populates default admin account `admin@coreresolvedesk.com` / `admin123`, support agent `agent@coreresolvedesk.com` / `agent123`, user account `user@coreresolvedesk.com` / `user123`, and sample complaint tickets:
+Populates default admin, agent, user accounts, and sample complaint tickets:
 
 ```bash
 cd server
@@ -76,26 +89,26 @@ npm run seed
 
 ---
 
-## 4. DATABASE DEVELOPMENT (MongoDB)
+## 🗄️ 4. DATABASE DEVELOPMENT (MongoDB)
 
-- **MongoDB URI**: `mongodb+srv://sazincse_db_user:complaint123@cluster0.luvkf4q.mongodb.net/?appName=Cluster0`
+- **MongoDB URI**: `mongodb+srv://<db_user>:<password>@cluster0.luvkf4q.mongodb.net/?appName=Cluster0`
 - **Database connector**: `server/src/config/db.js` using Mongoose ORM.
 
 ---
 
-## 5. FRONTEND DEVELOPMENT
+## 🎨 5. FRONTEND DEVELOPMENT
 
-Built with **React 18**, **Vite**, **Lucide icons**, and **Vanilla CSS** styled with **Glassmorphism Design System** (`glass-panel`, `glass-card`, `glass-nav`, backdrop blurs, glow borders, and responsive flex/grid layouts).
+Built with **React 18**, **Vite**, **Lucide icons**, and **Vanilla CSS** styled with an **Airy Sunrise Light Theme** (`bg-canvas`, solid crisp cards with drop shadows, warm gradient accents, and responsive flex/grid layouts). 
+Fonts: **Outfit** & **Inter**.
 
 ---
 
-## 6. PROJECT EXECUTION
+## 🚀 6. PROJECT EXECUTION
 
 ### Step 1: Start Backend API Server
 
 ```bash
 cd server
-npm run seed
 npm run dev
 # Running on http://localhost:5000
 ```
@@ -107,18 +120,3 @@ cd client
 npm run dev
 # Running on http://localhost:3000
 ```
-
----
-
-## DEMO & EVALUATION LINKS SUMMARY
-
-- **GitHub Repository**: `https://github.com/sazin-13/OCR`
-- **Project Documentation Drive**: `https://drive.google.com/drive/folders/1Y3JpqHSJQjZ1EJNRQAXip4cEMVGBz-2j?usp=sharing`
-- **Live Render Backend API**: `https://ocr-backend-ylhy.onrender.com`
-- **Live Vercel Frontend**: `https://ocr-vcco.vercel.app/`
-- **Admin Email**: `admin@coreresolvedesk.com`
-- **Admin Password**: `admin123`
-- **Agent Email**: `agent@coreresolvedesk.com`
-- **Agent Password**: `agent123`
-- **User Email**: `user@coreresolvedesk.com`
-- **User Password**: `user123`
