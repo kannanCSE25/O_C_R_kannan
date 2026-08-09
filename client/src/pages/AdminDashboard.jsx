@@ -73,7 +73,7 @@ const AdminDashboard = () => {
       {/* Admin Title Banner */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div>
-          <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: '#ffffff', letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+          <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: 'var(--text-bright)', letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
             <Shield size={28} style={{ color: 'var(--blue-light)' }} /> Platform Control & Analytics
           </h1>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginTop: '0.2rem' }}>
@@ -84,7 +84,7 @@ const AdminDashboard = () => {
 
       {/* Analytics HUD Grid */}
       <div className="hud-metrics-grid">
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#2563eb' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--blue-primary)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Total Platform Complaints</span>
             <div className="hud-metric-value">{summary.totalComplaints || 0}</div>
@@ -94,7 +94,7 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#f59e0b' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-pending)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Unassigned / Pending</span>
             <div className="hud-metric-value">{summary.pendingCount || 0}</div>
@@ -104,7 +104,7 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#38bdf8' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-progress)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">In Progress</span>
             <div className="hud-metric-value">{summary.inProgressCount || 0}</div>
@@ -114,7 +114,7 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#10b981' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-resolved)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Resolved</span>
             <div className="hud-metric-value">{summary.resolvedCount || 0}</div>
@@ -124,13 +124,13 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#f59e0b' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-pending)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Satisfaction Score</span>
             <div className="hud-metric-value">{summary.avgRating || '0.0'} / 5.0</div>
           </div>
           <div className="hud-metric-icon">
-            <Star size={24} fill="#f59e0b" />
+            <Star size={24} fill="var(--status-pending)" />
           </div>
         </div>
       </div>
@@ -189,9 +189,9 @@ const AdminDashboard = () => {
                   <td>{c.userId?.name}</td>
                   <td>
                     {c.agentId ? (
-                      <span style={{ color: '#10b981', fontWeight: '600' }}>{c.agentId.name}</span>
+                      <span style={{ color: 'var(--status-resolved)', fontWeight: '600' }}>{c.agentId.name}</span>
                     ) : (
-                      <span style={{ color: '#ef4444', fontWeight: '600' }}>Unassigned</span>
+                      <span style={{ color: 'var(--status-rejected)', fontWeight: '600' }}>Unassigned</span>
                     )}
                   </td>
                   <td><StatusBadge status={c.status} /></td>
@@ -284,7 +284,7 @@ const AdminDashboard = () => {
                 <tr key={f._id}>
                   <td style={{ fontFamily: 'JetBrains Mono, monospace', color: 'var(--blue-light)', fontWeight: '700' }}>{f.complaintId?.ticketId}</td>
                   <td>{f.userId?.name}</td>
-                  <td style={{ color: '#f59e0b', fontWeight: '700' }}>
+                  <td style={{ color: 'var(--status-pending)', fontWeight: '700' }}>
                     {f.rating} ★
                   </td>
                   <td>{f.comment || 'No written comment'}</td>

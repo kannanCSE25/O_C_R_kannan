@@ -42,7 +42,7 @@ const ComplaintDetail = () => {
   if (!complaint) {
     return (
       <div style={{ textAlign: 'center', padding: '4rem' }}>
-        <p style={{ color: '#ef4444', marginBottom: '1rem' }}>Ticket not found or access denied.</p>
+        <p style={{ color: 'var(--status-rejected)', marginBottom: '1rem' }}>Ticket not found or access denied.</p>
         <Link to="/" className="btn-glass-secondary">
           Return Home
         </Link>
@@ -115,7 +115,7 @@ const ComplaintDetail = () => {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1.25rem' }}>
               <div>
                 <span className="ticket-id-tag">{complaint.ticketId}</span>
-                <h1 style={{ fontSize: '1.5rem', fontWeight: '800', marginTop: '0.4rem', color: '#ffffff' }}>{complaint.title}</h1>
+                <h1 style={{ fontSize: '1.5rem', fontWeight: '800', marginTop: '0.4rem', color: 'var(--text-bright)' }}>{complaint.title}</h1>
               </div>
               <StatusBadge status={complaint.status} />
             </div>
@@ -153,17 +153,17 @@ const ComplaintDetail = () => {
                 <h4 style={{ fontSize: '0.85rem', fontWeight: '700', color: 'var(--blue-light)', marginBottom: '0.3rem', textTransform: 'uppercase' }}>
                   Resolution Notes Log
                 </h4>
-                <p style={{ fontSize: '0.9rem', color: '#ffffff', lineHeight: '1.5' }}>{complaint.resolutionNotes}</p>
+                <p style={{ fontSize: '0.9rem', color: 'var(--text-bright)', lineHeight: '1.5' }}>{complaint.resolutionNotes}</p>
               </div>
             )}
           </div>
 
           {feedback && (
             <div className="glass-card" style={{ padding: '1.75rem' }}>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: '700', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#ffffff' }}>
-                <Star size={18} fill="#f59e0b" style={{ color: '#f59e0b' }} /> Customer Rating Feedback
+              <h3 style={{ fontSize: '1.05rem', fontWeight: '700', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--text-bright)' }}>
+                <Star size={18} fill="var(--status-pending)" style={{ color: 'var(--status-pending)' }} /> Customer Rating Feedback
               </h3>
-              <div style={{ fontSize: '1.4rem', fontWeight: '800', color: '#f59e0b', marginBottom: '0.3rem' }}>
+              <div style={{ fontSize: '1.4rem', fontWeight: '800', color: 'var(--status-pending)', marginBottom: '0.3rem' }}>
                 {feedback.rating} / 5.0
               </div>
               <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', fontStyle: 'italic' }}>
@@ -175,11 +175,11 @@ const ComplaintDetail = () => {
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
           <div className="glass-card" style={{ padding: '1.75rem' }}>
-            <h3 style={{ fontSize: '1.05rem', fontWeight: '700', marginBottom: '1.25rem', color: '#ffffff' }}>Dispatch Details</h3>
+            <h3 style={{ fontSize: '1.05rem', fontWeight: '700', marginBottom: '1.25rem', color: 'var(--text-bright)' }}>Dispatch Details</h3>
 
             <div style={{ marginBottom: '1.25rem' }}>
               <div style={{ fontSize: '0.75rem', fontWeight: '700', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>CUSTOMER ENTITY</div>
-              <div style={{ fontWeight: '700', display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.95rem', color: '#fff', marginTop: '0.2rem' }}>
+              <div style={{ fontWeight: '700', display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.95rem', color: 'var(--text-bright)', marginTop: '0.2rem' }}>
                 <User size={15} style={{ color: 'var(--blue-light)' }} /> {complaint.userId?.name}
               </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-sub)' }}>{complaint.userId?.email}</div>
@@ -189,13 +189,13 @@ const ComplaintDetail = () => {
               <div style={{ fontSize: '0.75rem', fontWeight: '700', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>ASSIGNED SPECIALIST</div>
               {complaint.agentId ? (
                 <div style={{ marginTop: '0.2rem' }}>
-                  <div style={{ fontWeight: '700', color: '#10b981', display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.95rem' }}>
+                  <div style={{ fontWeight: '700', color: 'var(--status-resolved)', display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.95rem' }}>
                     <Headset size={15} /> {complaint.agentId.name}
                   </div>
                   <div style={{ fontSize: '0.8rem', color: 'var(--text-sub)' }}>{complaint.agentId.department}</div>
                 </div>
               ) : (
-                <div style={{ color: '#ef4444', fontSize: '0.88rem', marginTop: '0.2rem', fontWeight: '600' }}>Unassigned</div>
+                <div style={{ color: 'var(--status-rejected)', fontSize: '0.88rem', marginTop: '0.2rem', fontWeight: '600' }}>Unassigned</div>
               )}
             </div>
 

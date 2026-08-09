@@ -1,7 +1,7 @@
 import React, { useState, useContext } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
-import { UserPlus, Shield, User, Mail, Lock, Phone } from 'lucide-react';
+import { UserPlus, Hexagon, User, Mail, Lock, Phone } from 'lucide-react';
 
 const Register = () => {
   const [name, setName] = useState('');
@@ -37,13 +37,13 @@ const Register = () => {
       <div className="glass-card" style={{ width: '100%', maxWidth: '480px', padding: '2.5rem 2rem' }}>
         <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
           <div className="brand-logo-icon" style={{ width: '50px', height: '50px', margin: '0 auto 1rem auto', borderRadius: '14px' }}>
-            <Shield size={26} />
+            <Hexagon size={26} />
           </div>
-          <h2 style={{ fontSize: '1.6rem', fontWeight: '800', color: '#ffffff', letterSpacing: '-0.02em' }}>
+          <h2 style={{ fontSize: '1.6rem', fontWeight: '800', color: 'var(--text-bright)', letterSpacing: '-0.02em' }}>
             Create Platform Account
           </h2>
           <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginTop: '0.3rem' }}>
-            Join OmniResolve Incident Network
+            Join Nexus Core Network
           </p>
         </div>
 

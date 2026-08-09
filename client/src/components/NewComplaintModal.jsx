@@ -45,7 +45,7 @@ const NewComplaintModal = ({ isOpen, onClose, onCreated }) => {
       <div className="action-drawer" onClick={(e) => e.stopPropagation()}>
         <div className="drawer-header">
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-            <div style={{ padding: '0.4rem', borderRadius: '8px', background: 'rgba(0, 242, 254, 0.1)', color: 'var(--neon-cyan)' }}>
+            <div style={{ padding: '0.4rem', borderRadius: '8px', background: 'var(--blue-glow)', color: 'var(--blue-light)' }}>
               <Sparkles size={18} />
             </div>
             <h3 className="drawer-title">Dispatch New Ticket</h3>
@@ -57,7 +57,7 @@ const NewComplaintModal = ({ isOpen, onClose, onCreated }) => {
 
         <div className="drawer-body">
           {error && (
-            <div style={{ padding: '0.85rem 1rem', background: 'rgba(244, 63, 94, 0.12)', color: 'var(--neon-rose)', borderRadius: 'var(--radius-sm)', border: '1px solid rgba(244, 63, 94, 0.3)', marginBottom: '1.25rem', fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+            <div style={{ padding: '0.85rem 1rem', background: 'var(--status-rejected-bg)', color: 'var(--status-rejected)', borderRadius: 'var(--radius-sm)', border: '1px solid var(--status-rejected)', marginBottom: '1.25rem', fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
               <AlertCircle size={18} />
               {error}
             </div>

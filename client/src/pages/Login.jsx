@@ -1,7 +1,7 @@
 import React, { useState, useContext } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
-import { LogIn, UserCheck, Headset, Shield, Lock, Mail } from 'lucide-react';
+import { LogIn, UserCheck, Headset, Hexagon, Lock, Mail } from 'lucide-react';
 
 const Login = () => {
   const [email, setEmail] = useState('');
@@ -21,13 +21,13 @@ const Login = () => {
 
   const handleDemoLogin = (demoRole) => {
     if (demoRole === 'ADMIN') {
-      setEmail('admin@coreresolvedesk.com');
+      setEmail('admin@auraflow.com');
       setPassword('admin123');
     } else if (demoRole === 'AGENT') {
-      setEmail('agent@coreresolvedesk.com');
+      setEmail('agent@auraflow.com');
       setPassword('agent123');
     } else {
-      setEmail('user@coreresolvedesk.com');
+      setEmail('user@auraflow.com');
       setPassword('user123');
     }
   };
@@ -37,13 +37,13 @@ const Login = () => {
       <div className="glass-card" style={{ width: '100%', maxWidth: '440px', padding: '2.5rem 2rem' }}>
         <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
           <div className="brand-logo-icon" style={{ width: '50px', height: '50px', margin: '0 auto 1rem auto', borderRadius: '14px' }}>
-            <Shield size={26} />
+            <Hexagon size={26} />
           </div>
-          <h2 style={{ fontSize: '1.6rem', fontWeight: '800', color: '#ffffff', letterSpacing: '-0.02em' }}>
+          <h2 style={{ fontSize: '1.6rem', fontWeight: '800', color: 'var(--text-bright)', letterSpacing: '-0.02em' }}>
             Welcome Back
           </h2>
           <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginTop: '0.3rem' }}>
-            Access OmniResolve Control Center
+            Access Nexus Core Workspace
           </p>
         </div>
 
@@ -55,7 +55,7 @@ const Login = () => {
             <input
               type="email"
               className="form-input"
-              placeholder="user@coreresolvedesk.com"
+              placeholder="user@auraflow.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
@@ -94,7 +94,7 @@ const Login = () => {
               <Headset size={13} style={{ color: '#38bdf8' }} /> Agent
             </button>
             <button type="button" onClick={() => handleDemoLogin('ADMIN')} className="btn-glass-secondary" style={{ fontSize: '0.75rem', padding: '0.45rem', justifyContent: 'center' }}>
-              <Shield size={13} style={{ color: '#2563eb' }} /> Admin
+              <Leaf size={13} style={{ color: '#2563eb' }} /> Admin
             </button>
           </div>
         </div>

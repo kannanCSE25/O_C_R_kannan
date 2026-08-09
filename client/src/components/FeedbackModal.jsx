@@ -57,7 +57,7 @@ const FeedbackModal = ({ isOpen, onClose, complaint, onSubmitted }) => {
           </div>
 
           {error && (
-            <div style={{ padding: '0.75rem', background: 'rgba(239,68,68,0.15)', color: '#f87171', borderRadius: '8px', marginBottom: '1rem', fontSize: '0.85rem' }}>
+            <div style={{ padding: '0.75rem', background: 'var(--status-rejected-bg)', color: 'var(--status-rejected)', borderRadius: '8px', marginBottom: '1rem', fontSize: '0.85rem' }}>
               {error}
             </div>
           )}

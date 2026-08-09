@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
-import { Shield, LogOut, LayoutDashboard, Home, Plus, Activity, UserCheck } from 'lucide-react';
+import { Leaf, LogOut, LayoutDashboard, Home, Plus, Activity, UserCheck, Hexagon } from 'lucide-react';
 
 const Navbar = ({ onOpenNewComplaint }) => {
   const { user, logout } = useContext(AuthContext);
@@ -26,9 +26,9 @@ const Navbar = ({ onOpenNewComplaint }) => {
     <nav className="floating-navbar">
       <Link to="/" className="brand-logo">
         <div className="brand-logo-icon">
-          <Shield size={20} />
+          <Hexagon size={20} />
         </div>
-        <span>OmniResolve</span>
+        <span>Aura Flow</span>
       </Link>
 
       <div className="nav-links-group">
@@ -59,10 +59,10 @@ const Navbar = ({ onOpenNewComplaint }) => {
               {user.name ? user.name.charAt(0).toUpperCase() : 'U'}
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', lineHeight: '1.2' }}>
-              <span style={{ fontSize: '0.82rem', fontWeight: '700', color: 'var(--text-bright)' }}>
+              <span style={{ fontSize: '0.82rem', fontWeight: '700', color: 'var(--text-main)' }}>
                 {user.name}
               </span>
-              <span style={{ fontSize: '0.68rem', fontWeight: '700', color: 'var(--neon-cyan)', textTransform: 'uppercase' }}>
+              <span style={{ fontSize: '0.68rem', fontWeight: '700', color: 'var(--text-muted)', textTransform: 'uppercase' }}>
                 {user.role}
               </span>
             </div>

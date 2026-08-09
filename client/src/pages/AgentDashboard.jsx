@@ -73,7 +73,7 @@ const AgentDashboard = () => {
       {/* Header */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div>
-          <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: '#ffffff', letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+          <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: 'var(--text-bright)', letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
             <Headset size={28} style={{ color: 'var(--blue-light)' }} /> Resolution Command Center
           </h1>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginTop: '0.2rem' }}>
@@ -84,7 +84,7 @@ const AgentDashboard = () => {
 
       {/* HUD Stats Grid */}
       <div className="hud-metrics-grid">
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#2563eb' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--blue-primary)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Assigned Tickets</span>
             <div className="hud-metric-value">{totalAssigned}</div>
@@ -94,7 +94,7 @@ const AgentDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#f59e0b' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-pending)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Pending Action</span>
             <div className="hud-metric-value">{pendingCount}</div>
@@ -104,7 +104,7 @@ const AgentDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#38bdf8' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-progress)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">In Progress</span>
             <div className="hud-metric-value">{inProgressCount}</div>
@@ -114,7 +114,7 @@ const AgentDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#10b981' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-resolved)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Resolved</span>
             <div className="hud-metric-value">{resolvedCount}</div>
@@ -127,7 +127,7 @@ const AgentDashboard = () => {
 
       {/* Controls Bar */}
       <div className="workspace-controls">
-        <h3 style={{ fontSize: '1.05rem', fontWeight: '700', color: '#ffffff' }}>Active Queue Matrix</h3>
+        <h3 style={{ fontSize: '1.05rem', fontWeight: '700', color: 'var(--text-bright)' }}>Active Queue Matrix</h3>
         <select
           className="form-select"
           style={{ width: '180px', borderRadius: 'var(--radius-pill)', padding: '0.55rem 0.85rem', fontSize: '0.82rem' }}
@@ -179,7 +179,7 @@ const AgentDashboard = () => {
                   </td>
                   <td>{c.category}</td>
                   <td>
-                    <span style={{ fontSize: '0.78rem', fontWeight: '700', color: c.priority === 'Urgent' ? '#ef4444' : c.priority === 'High' ? '#f59e0b' : 'var(--text-muted)' }}>
+                    <span style={{ fontSize: '0.78rem', fontWeight: '700', color: c.priority === 'Urgent' ? 'var(--status-rejected)' : c.priority === 'High' ? 'var(--status-pending)' : 'var(--text-muted)' }}>
                       {c.priority}
                     </span>
                   </td>

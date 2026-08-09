@@ -92,7 +92,7 @@ const UserDashboard = () => {
                           <MessageSquare size={12} /> Chat
                         </button>
                         {(c.status === 'Resolved' || c.status === 'Rejected') && (
-                          <button onClick={() => setSelectedFeedbackComplaint(c)} className="btn-glass-secondary" style={{ padding: '0.25rem 0.55rem', fontSize: '0.72rem', color: '#f59e0b' }}>
+                          <button onClick={() => setSelectedFeedbackComplaint(c)} className="btn-glass-secondary" style={{ padding: '0.25rem 0.55rem', fontSize: '0.72rem', color: 'var(--status-pending)' }}>
                             <Star size={12} /> Rate
                           </button>
                         )}
@@ -117,7 +117,7 @@ const UserDashboard = () => {
             <StatusBadge status={c.status} />
           </div>
 
-          <h4 style={{ fontSize: '1.05rem', fontWeight: '700', color: '#fff', marginBottom: '0.5rem' }}>{c.title}</h4>
+          <h4 style={{ fontSize: '1.05rem', fontWeight: '700', color: 'var(--text-bright)', marginBottom: '0.5rem' }}>{c.title}</h4>
           <p className="ticket-description-preview" style={{ marginBottom: '1.2rem' }}>{c.description}</p>
 
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', paddingTop: '0.85rem', borderTop: '1px solid var(--border-glass)' }}>
@@ -183,7 +183,7 @@ const UserDashboard = () => {
       {/* Workspace Header */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div>
-          <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: '#ffffff', letterSpacing: '-0.02em' }}>
+          <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: 'var(--text-bright)', letterSpacing: '-0.02em' }}>
             User Workspace
           </h1>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginTop: '0.2rem' }}>
@@ -197,7 +197,7 @@ const UserDashboard = () => {
 
       {/* HUD Metrics Grid */}
       <div className="hud-metrics-grid">
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#2563eb' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--blue-primary)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Total Logged</span>
             <div className="hud-metric-value">{totalCount}</div>
@@ -207,7 +207,7 @@ const UserDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#f59e0b' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-pending)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Pending Review</span>
             <div className="hud-metric-value">{pendingCount}</div>
@@ -217,7 +217,7 @@ const UserDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#38bdf8' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-progress)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">In Progress</span>
             <div className="hud-metric-value">{progressCount}</div>
@@ -227,7 +227,7 @@ const UserDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card hud-metric-card" style={{ '--accent-color': '#10b981' }}>
+        <div className="glass-card hud-metric-card" style={{ '--accent-color': 'var(--status-resolved)' }}>
           <div className="hud-metric-info">
             <span className="hud-metric-label">Resolved</span>
             <div className="hud-metric-value">{resolvedCount}</div>
