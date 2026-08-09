@@ -26,7 +26,7 @@
 ## 🏛 MVC PATTERN EXPLANATION
 
 - **Model Layer (`server/src/models/`)**: Mongoose models defining schemas for `User.js`, `Complaint.js`, `Chat.js`, and `Feedback.js`.
-- **View Layer (`client/src/`)**: Dynamic React components rendered with a modern, vibrant **Airy Sunrise Light Theme**, utilizing clean CSS grid structures, and interactive states.
+- **View Layer (`client/src/`)**: Dynamic React components rendered with a modern, vibrant **Dark Glassmorphism Theme**, utilizing clean CSS grid structures, and interactive states.
 - **Controller Layer (`server/src/controllers/`)**: Business logic processing requests, performing database CRUD operations, and returning structured JSON API payloads.
 
 ---
@@ -85,7 +85,7 @@ npm run seed
 
 ## 🎨 5. FRONTEND DEVELOPMENT
 
-Built with **React 18**, **Vite**, **Lucide icons**, and **Vanilla CSS** styled with an **Airy Sunrise Light Theme** (`bg-canvas`, solid crisp cards with drop shadows, warm gradient accents, and responsive flex/grid layouts). 
+Built with **React 18**, **Vite**, **Lucide icons**, and **Vanilla CSS** styled with a **Dark Glassmorphism Theme** (deep backgrounds, glowing neon accents, and interactive glass-effect panels). 
 Fonts: **Outfit** & **Inter**.
 
 ---
@@ -112,11 +112,10 @@ npm run dev
 
 ## 🔗 DEMO & EVALUATION LINKS SUMMARY
 
-- **GitHub Repository**: [https://github.com/santhiya-002/O_C_R](https://github.com/santhiya-002/O_C_R)
-- **Live Vercel Frontend**: [https://o-c-r.vercel.app/](https://o-c-r.vercel.app/)
-- **Live Render Backend API**: [https://o-c-r.onrender.com](https://o-c-r.onrender.com)
-- **Project Documentation**: [Google Drive Folder](https://drive.google.com/drive/folders/14DzQTvjcoyOIxSPvTf2w_pOjI-bqthNX?usp=drive_link)
-- **Project Demo Video**: [Google Drive Folder](https://drive.google.com/drive/folders/1cYiRFA9p4zu_ApVhvpJpcxI8RBrXf5Tg?usp=drive_link)
+- **GitHub Repository**: [https://github.com/kannanCSE25/O_C_R_kannan](https://github.com/kannanCSE25/O_C_R_kannan)
+- **Live Vercel Frontend**: [https://o-c-r-kannan.vercel.app/](https://o-c-r-kannan.vercel.app/)
+- **Live Render Backend API**: [https://o-c-r-kannan-server.onrender.com](https://o-c-r-kannan-server.onrender.com)
+- **Project Documentation & Assets**: [Google Drive Folder](https://drive.google.com/drive/folders/1IKrSx0fTwq48SXFP594t0he6PeJVu772?usp=sharing)
 - **Admin Email**: `admin@coreresolvedesk.com` | **Password**: `admin123`
 - **Agent Email**: `agent@coreresolvedesk.com` | **Password**: `agent123`
 - **User Email**: `user@coreresolvedesk.com`   | **Password**: `user123`
