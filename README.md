@@ -115,7 +115,8 @@ npm run dev
 - **GitHub Repository**: [https://github.com/kannanCSE25/O_C_R_kannan](https://github.com/kannanCSE25/O_C_R_kannan)
 - **Live Vercel Frontend**: [https://o-c-r-kannan.vercel.app/](https://o-c-r-kannan.vercel.app/)
 - **Live Render Backend API**: [https://o-c-r-kannan-server.onrender.com](https://o-c-r-kannan-server.onrender.com)
-- **Project Documentation & Assets**: [Google Drive Folder](https://drive.google.com/drive/folders/1IKrSx0fTwq48SXFP594t0he6PeJVu772?usp=sharing)
+- **Project Video**: [Google Drive Folder](https://drive.google.com/drive/folders/1IKrSx0fTwq48SXFP594t0he6PeJVu772?usp=sharing)
+- **Project Documentation**:[Google Drive Folder](https://drive.google.com/drive/folders/1fffJdiJD_eBFGL6lsxY3XDsJdVNFFLGk?usp=drive_link)
 - **Admin Email**: `admin@coreresolvedesk.com` | **Password**: `admin123`
 - **Agent Email**: `agent@coreresolvedesk.com` | **Password**: `agent123`
 - **User Email**: `user@coreresolvedesk.com`   | **Password**: `user123`
